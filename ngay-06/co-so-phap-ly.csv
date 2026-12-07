@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,Vị trí đón và trả cần thiết để ghép xe và tính cước theo Điều 19 khoản 1 điểm d Luật 91/2025/QH15.
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH,Khách chưa đồng ý riêng cho mục đích tiếp thị theo Điều 9.
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;DUNG_MUC_DICH,Ô bật sẵn không thể hiện sự đồng ý hợp lệ theo Điều 9 và Điều 6 Nghị định 356/2025.
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,DUNG_MUC_DICH;TOI_THIEU,Chỉ cung cấp trong phạm vi yêu cầu hợp pháp của cơ quan có thẩm quyền theo Điều 19 khoản 1 điểm c.
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH,"Bán lịch sử chuyến cho công ty bảo hiểm không có căn cứ hợp pháp trong đề bài, đối chiếu Điều 7 khoản 6 và Điều 17."
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,"Không có căn cứ giữ ảnh tài xế vô thời hạn sau khi nghỉ, theo Điều 3 và Điều 14."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,,TOI_THIEU,Dữ liệu thống kê đã khử nhận dạng thực sự không còn là dữ liệu cá nhân theo Điều 2 khoản 1.
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,DUNG_MUC_DICH;TOI_THIEU,Chia sẻ vị trí cần thiết khi khách bấm SOS để hỗ trợ tình huống cấp bách theo Điều 19 khoản 1 điểm a.

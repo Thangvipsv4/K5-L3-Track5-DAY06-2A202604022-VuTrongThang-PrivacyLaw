@@ -1,2 +1,12 @@
 buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
-A1,app_tai_xe,kho_tai_xe,thoi_diem_quet,VN,CASECO,"Ví dụ: sửa, thêm trường, rồi viết tiếp các mũi tên còn lại"
+A1,app_tai_xe,kho_tai_xe,anh_khuon_mat;thoi_diem_quet,VN,CASECO,Kho tài xế tại TP.HCM.
+A2,app_tai_xe,api_facecheck_sg,anh_khuon_mat;anh_cccd,NUOC_NGOAI,BEN_XU_LY,Đã xác nhận máy chủ API ở Singapore.
+A3,api_facecheck_sg,kho_tai_xe,vector_khuon_mat;ket_qua_khop,VN,CASECO,Luồng logic từ API đến nơi lưu kết quả tại TP.HCM.
+A4,kho_tai_xe,khoa_tai_khoan,ket_qua_khop,NUOC_NGOAI,CASECO,Chưa xác minh vị trí triển khai. Phân loại theo quy ước Handout 16.
+B1,app_tai_xe,kho_tai_xe,toa_do_gps;toc_do;gia_toc,VN,CASECO,Gửi về kho mỗi 5 phút.
+B2,kho_tai_xe,safescore,toa_do_gps;toc_do;gia_toc,NUOC_NGOAI,CASECO,Chưa xác minh vị trí triển khai. Phân loại theo quy ước Handout 16.
+B3,safescore,xac_dinh_uu_tien,diem_an_toan,NUOC_NGOAI,CASECO,Chưa xác minh vị trí triển khai. Phân loại theo quy ước Handout 16.
+B4,xac_dinh_uu_tien,xep_chuyen,muc_uu_tien,NUOC_NGOAI,CASECO,Chưa xác minh vị trí triển khai. Phân loại theo quy ước Handout 16.
+B5,safescore,thuong_ky_luat,diem_an_toan,NUOC_NGOAI,CASECO,Chưa xác minh vị trí triển khai. Phân loại theo quy ước Handout 16.
+C1,kho_tai_xe,sao_luu_sg,anh_khuon_mat;thoi_diem_quet;vector_khuon_mat;ket_qua_khop;toa_do_gps;toc_do;gia_toc,NUOC_NGOAI,BEN_XU_LY,Đã xác nhận vùng sao lưu ở Singapore. Giả định nhà cung cấp sao lưu thay CaseCo. Cần xác minh hợp đồng.
+C2,app_tai_xe,sdk_phan_tich,danh_ba_dien_thoai;danh_sach_ung_dung,NUOC_NGOAI,BEN_THU_BA,SDK chưa rõ nơi lưu. Phân loại theo quy ước Handout 16.
